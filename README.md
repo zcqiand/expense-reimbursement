@@ -1,5 +1,7 @@
 # 财务报销系统
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 中小企业财务报销流程系统。员工提交报销单、经理审批、财务付款。
 
 ## 架构（v2）
