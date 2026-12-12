@@ -1,6 +1,6 @@
 # 経費精算システム
 
-[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | 日本語
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | 日本語
 
 中小企業向けの経費精算ワークフローシステムです。従業員が精算申請を提出し、マネージャーが承認し、財務が支払います。
 
